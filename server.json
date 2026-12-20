@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/json-patch-preview",
+  "title": "Json Patch Preview",
+  "description": "Analyze json patch preview inputs with a free preview and optional x402 API.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/gptenv/json-patch-preview",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gptenv-x402-catalog.defcronyke.workers.dev/utilities/json-patch-preview/mcp"
+    }
+  ]
+}
